@@ -1,5 +1,4 @@
 const { app, BrowserWindow } = require("electron");
-const path = require("path");
 
 app.whenReady().then(() => {
   const mainWindow = new BrowserWindow({
@@ -11,7 +10,13 @@ app.whenReady().then(() => {
     // 开发环境：加载 Vite 开发服务器
     mainWindow.loadURL("http://localhost:5173");
   } else {
-    // 生产环境：加载构建后的静态文件
-    mainWindow.loadFile(path.join(__dirname, "../dist/index.html"));
+    const httpServer = require("http-server");
+    const server = httpServer.createServer({ root: "./dist" });
+    server.listen(3000);
+
+    const win = new BrowserWindow({
+      webPreferences: { nodeIntegration: false },
+    });
+    win.loadURL("http://localhost:3000"); // 而不是 loadFile()
   }
 });
