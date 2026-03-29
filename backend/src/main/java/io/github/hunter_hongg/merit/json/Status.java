@@ -1,4 +1,4 @@
-package io.github.com.hunter_hongg.merit.json;
+package io.github.hunter_hongg.merit.json;
 
 public record Status (
     String status,

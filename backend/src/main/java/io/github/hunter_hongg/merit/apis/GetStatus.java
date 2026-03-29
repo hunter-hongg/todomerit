@@ -1,6 +1,6 @@
-package io.github.com.hunter_hongg.merit.apis;
+package io.github.hunter_hongg.merit.apis;
 
-import io.github.com.hunter_hongg.merit.json.Status;
+import io.github.hunter_hongg.merit.json.Status;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 

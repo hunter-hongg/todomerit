@@ -1,4 +1,4 @@
-package io.github.com.hunter_hongg.merit;
+package io.github.hunter_hongg.merit;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

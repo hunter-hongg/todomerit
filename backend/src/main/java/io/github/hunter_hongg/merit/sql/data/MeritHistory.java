@@ -1,4 +1,4 @@
-package io.github.com.hunter_hongg.merit.sql;
+package io.github.hunter_hongg.merit.sql.data;
 
 import jakarta.persistence.*;
 import lombok.Data;
@@ -6,7 +6,7 @@ import lombok.NoArgsConstructor;
 import lombok.AllArgsConstructor;
 
 @Entity
-@Table(name = "users")
+@Table(name = "history")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
